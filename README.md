@@ -1,2 +1,2 @@
-# Granny-Chair-Mode
+# Granny: Chair Mode
 a Difficulty Slop Mod - Granny: Chair Mode...
